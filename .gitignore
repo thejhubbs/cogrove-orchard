@@ -1,0 +1,14 @@
+# Separate repos — Heirloom, and each grove
+Heirloom/
+Groves/*
+!Groves/.gitkeep
+
+# Secrets
+.env
+*-env
+
+# Build output and caches
+**/dist/
+**/node_modules/
+__pycache__/
+*.pyc

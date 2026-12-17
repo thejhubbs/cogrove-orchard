@@ -1,0 +1,19 @@
+# CoGrove Orchard
+
+This `@Orchard` lets `@The Publisher` develop `@The System` on the same `@Machine` that runs a copy of the `@Heirloom` as shipped.
+
+---
+
+## Promises
+
+### A Working Copy of Its Own
+
+`@The Publisher` can change and test `@The System` in a `@Grove` of their own while the `@Heirloom` continues to serve the other applications. A change in the working copy reaches the serving copy only through the `@Heirloom - Channel` this copy follows.
+
+### Shared Work
+
+The `@Heirloom` coordinates what the applications share on this `@Machine`. Each `@Grove` decides what to publish through the shared web server and keeps its own history.
+
+### A Fresh Start
+
+`@The Publisher` can plant a fresh `@Grove` to try a change, then discard it. The work of the other applications stays intact.

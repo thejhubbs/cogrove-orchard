@@ -3,6 +3,8 @@
 What an `@Agent` working at the `@Orchard` `@Folder - Root` follows. `AGENTS.md` sends it here.
 
 ## Where You Are
+The name of this folder is the name of the `@Orchard`. Read `<Name>.mdai` for what the applications here can count on and `<Name> Charter.mdai`, when present, for what this computer is for. Use that purpose when suggesting what to install, start or run.
+
 This is an `@Orchard`. `Heirloom/` holds the `@Heirloom`, and `Groves/` holds each `@Grove` of `@The User`'s own.
 The `@Heirloom` and each `@Grove` are repositories of their own, which the git of the `@Orchard` ignores.
 
@@ -11,6 +13,13 @@ The `@Heirloom` is the copy of the originals that `@The User` holds. It is left 
 It still has a job: it serves the `@Orchard`. Its site is the one page that lists each `@Grove`, and each `@Workflow` that acts on the whole `@Orchard` runs from inside it.
 
 Work is made in a `@Grove`. Each `@Grove` opens as its own editor window, and `@AI Chat` opened there works in that `@Grove`.
+
+## Naming This Computer
+On a fresh clone, offer to keep `CoGrove Orchard` or use a name of the user's choice. A name they already chose for the folder is their answer. Settle the name before installing anything inside it.
+
+Keep the folder name, the stems and first headings of the Spec and its Facets, and the links in `README.md` together. For example, `Workshop Orchard/` holds `Workshop Orchard.mdai` and optionally `Workshop Orchard Charter.mdai`. Keep the body of each file. Leave the operating system's hostname alone.
+
+If the Charter describes the computer the clone came from, ask what this computer is for before relying on that purpose. One sentence under Framing is enough. The user may leave the Charter empty or omit it.
 
 ## Where to Start
 Take the first of these that holds, and stop there until it is done.

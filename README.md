@@ -1,6 +1,6 @@
-# `@Orchard`
+# CoGrove Orchard
 
-The folder `@The System` lives in on one machine: the `@Heirloom`, and each `@Grove` of your own.
+This `@Orchard` brings the `@Heirloom` and your own applications together on one computer. The [Spec](CoGrove%20Orchard.mdai) says what they share. The optional [Charter](CoGrove%20Orchard%20Charter.mdai) says what you use this computer for.
 
 ## Clean Installation
 ### Before You Start
@@ -9,12 +9,19 @@ The folder `@The System` lives in on one machine: the `@Heirloom`, and each `@Gr
 - On Windows, WSL: the `@Orchard` is cloned into the Linux side, and VS Code opens it from there.
 
 ### With an `@Agent`
-Open an empty folder in VS Code, start a chat in Claude Code, and ask it to set up the `@Orchard` there from `https://github.com/thejhubbs/cogrove-orchard`.
-It clones the `@Orchard` and the `@Heirloom`, installs them, and plants your first `@Grove`. Open that `@Grove` as its own editor window, and start a chat there.
+Open the folder where you keep your projects in VS Code. In Claude Code, ask the `@Agent` to clone `https://github.com/thejhubbs/cogrove-orchard` into a new folder named `CoGrove Orchard` and follow its `AGENTS.md`.
+The agent helps you name this computer, install the `@Heirloom` and plant your first `@Grove`. Open that `@Grove` as its own editor window, and start a chat there.
 
 ### By Hand
 #### Clone the `@Orchard`
-`git clone https://github.com/thejhubbs/cogrove-orchard.git Orchard` and `cd` into it.
+```bash
+git clone https://github.com/thejhubbs/cogrove-orchard.git "CoGrove Orchard"
+cd "CoGrove Orchard"
+```
+
+If you choose a different name for this computer in `@The System`, give the folder, the Spec and any Charter that name before installing. Keep the file titles and links in step. The operating system keeps its own name for the computer.
+
+Read the Spec and Charter before using this copy on another computer. If the purpose differs, describe your own use under Framing in the Charter. One sentence is enough.
 
 #### Clone the `@Heirloom`
 `git clone https://github.com/thejhubbs/cogrove-heirloom.git Heirloom`.

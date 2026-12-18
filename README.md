@@ -4,12 +4,12 @@ This `@Orchard` brings the `@Heirloom` and your own applications together on one
 
 ## Clean Installation
 ### Before You Start
-- VS Code, with the Claude Code extension installed and signed in.
+- VS Code with the Claude Code and Codex extensions installed. Sign in to both.
 - git, signed in to GitHub.
 - On Windows, WSL: the `@Orchard` is cloned into the Linux side, and VS Code opens it from there.
 
 ### With an `@Agent`
-Open the folder where you keep your projects in VS Code. In Claude Code, ask the `@Agent` to clone `https://github.com/thejhubbs/cogrove-orchard` into a new folder named `CoGrove Orchard` and follow its `AGENTS.md`.
+Open the folder where you keep your projects in VS Code. Start an `@AI Chat` in either Claude Code or Codex. Ask the `@Agent` to clone `https://github.com/thejhubbs/cogrove-orchard` into a new folder named `CoGrove Orchard` and follow its `AGENTS.md`.
 The agent helps you name this computer, install the `@Heirloom` and plant your first `@Grove`. Open that `@Grove` as its own editor window, and start a chat there.
 
 ### By Hand

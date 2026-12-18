@@ -24,13 +24,16 @@ If you choose a different name for this computer in `@The System`, give the fold
 Read the Spec and Charter before using this copy on another computer. If the purpose differs, describe your own use under Framing in the Charter. One sentence is enough.
 
 #### Clone the `@Heirloom`
-`git clone https://github.com/thejhubbs/cogrove-heirloom.git Heirloom`.
-The `@Heirloom` is its own repository, ignored by the `@Orchard`. Leave it as cloned: your own work is made in a `@Grove` of your own.
+```bash
+git clone https://github.com/thejhubbs/cogrove-heirloom.git "Attributes/Heirloom Grove"
+```
+
+Leave this copy as cloned. It serves the whole `@Orchard`. Each application, including the `@Heirloom`, has its own repository.
 
 #### Install the `@Heirloom`
-Open `Heirloom/` as its own editor window, and start an `@AI Session` there.
+Open `Attributes/Heirloom Grove/` as its own editor window, and start an `@AI Session` there.
 Ask for `@Install a Grove`, then `@Set Up a Grove`.
 
 ### Create a `@Grove` of Your Own
-In `@AI Chat` in `Heirloom/`, ask for `@Create a Grove`. It talks through what the `@Grove` is for, plants it in `Groves/`, and writes its README.
+In `@AI Chat` in `Attributes/Heirloom Grove/`, ask for `@Create a Grove`. It talks through what the `@Grove` is for, plants it in `Subconcepts/Grove/Instances/`, and writes its README.
 Open the new `@Grove` as its own editor window, and ask for `@Install a Grove`, then `@Set Up a Grove`.

@@ -1,7 +1,7 @@
 # Separate repos — Heirloom, and each grove
-Heirloom/
-Groves/*
-!Groves/.gitkeep
+/Attributes/Heirloom Grove/
+/Subconcepts/Grove/Instances/*
+!/Subconcepts/Grove/Instances/.gitkeep
 
 # Secrets
 .env

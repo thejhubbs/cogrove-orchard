@@ -5,7 +5,7 @@ What an `@Agent` working at the `@Orchard` `@Folder - Root` follows. `AGENTS.md`
 ## Where You Are
 The name of this folder is the name of the `@Orchard`. Read `<Name>.mdai` for what the applications here can count on and `<Name> Charter.mdai`, when present, for what this computer is for. Use that purpose when suggesting what to install, start or run.
 
-This is an `@Orchard`. `Heirloom/` holds the `@Heirloom`, and `Groves/` holds each `@Grove` of `@The User`'s own.
+The `@Grove` at `Attributes/Heirloom Grove/` serves this `@Orchard`. Each application planted or cloned for work belongs directly under `Subconcepts/Grove/Instances/`, even a working copy of the same application that serves the `@Orchard`.
 The `@Heirloom` and each `@Grove` are repositories of their own, which the git of the `@Orchard` ignores.
 
 ## What Each Folder Is For
@@ -25,23 +25,23 @@ If the Charter describes the computer the clone came from, ask what this compute
 Take the first of these that holds, and stop there until it is done.
 
 ### There Is No `@Heirloom`
-`Heirloom/` is missing. `README.md` has the clone.
+`Attributes/Heirloom Grove/` is missing. `README.md` has the clone.
 
 ### The `@Heirloom` Is Not Installed
-`pycli` is not found, or `Heirloom/` holds no `.venv`.
-Find `Install a Grove Skill.mdai` under `Heirloom/` by its filename, and follow it from inside `Heirloom/`.
+`pycli` is not found, or `Attributes/Heirloom Grove/` holds no `.venv`.
+Find `Install a Grove Skill.mdai` under `Attributes/Heirloom Grove/` by its filename, and follow it from inside `Attributes/Heirloom Grove/`.
 
 ### The `@Heirloom` Is Not Set Up
 Its `@Start a Session` carries a warning, or its page does not open.
-`@Set Up a Grove`, run from inside `Heirloom/`, settles where this machine's `@Orchard` is served and brings up the page that lists each `@Grove` in it.
+`@Set Up a Grove`, run from inside `Attributes/Heirloom Grove/`, settles where this machine's `@Orchard` is served and brings up the page that lists each `@Grove` in it.
 
 ### There Is No `@Grove`
-`Groves/` holds no `@Grove` of `@The User`'s own.
-`@Create a Grove`, run from inside `Heirloom/`, talks through what the `@Grove` is for, plants it in `Groves/`, and writes its README.
+`Subconcepts/Grove/Instances/` holds no `@Grove` of `@The User`'s own.
+`@Create a Grove`, run from inside `Attributes/Heirloom Grove/`, talks through what the `@Grove` is for, plants it in `Subconcepts/Grove/Instances/`, and writes its README.
 `@The User` then opens the new `@Grove` as its own editor window, and asks there for `@Install a Grove`, then `@Set Up a Grove`.
 
 ### There Is a `@Grove`
-The work belongs in it, and not here or in `Heirloom/`.
+Work on an application belongs in its own folder under `Subconcepts/Grove/Instances/`.
 Ask which `@Grove` `@The User` means where more than one could be meant. Then read the `AGENTS.md` of that `@Grove`, and run each `@Workflow` it names from inside it.
 
 ## Running a `@Workflow`
@@ -56,4 +56,4 @@ Here at the root, commit with raw `git`.
 Then offer `@The User` the push right away. A change here is rare, and they will not think to ask.
 `git checkout`, `git switch` and `git reset --hard` are forbidden.
 
-A change inside a `@Grove` is committed from inside that `@Grove`, according to its own `AGENTS.md`. Nothing is changed inside `Heirloom/`, so nothing is committed there.
+A change inside a `@Grove` is committed from inside that `@Grove`, according to its own `AGENTS.md`. Nothing is changed inside `Attributes/Heirloom Grove/`, so nothing is committed there.
